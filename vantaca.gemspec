@@ -13,7 +13,7 @@ Gem::Specification.new do |spec|
   spec.version = Vantaca::VERSION
   spec.authors = ['Steven Hoffman']
   spec.email = ['shoffman@valenciamgmt.com']
-  spec.required_ruby_version = '>= 4.0.0'
+  spec.required_ruby_version = '>= 4.1.0'
   spec.metadata['rubygems_mfa_required'] = 'true'
 
   spec.summary = %(Vantaca API)
